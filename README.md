@@ -1,11 +1,6 @@
 
-# pbft-grpc-toy
-
-Minimal **PBFT** (Practical Byzantine Fault Tolerance) prototype in Go with a **gRPC transport**.
+Practical Byzantine Fault Tolerance prototype in Go with a **gRPC transport**.
 Runs a 4-node cluster (`f=1`) with **pre-prepare → prepare → commit** and a toy **view-change timeout**.
-
-> ⚠️ Educational only. Not production-safe.
-
 ## Quick start
 
 ### 0) Requirements
